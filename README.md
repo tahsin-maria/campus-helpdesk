@@ -11,8 +11,8 @@ It's a helpline to provide students with the required information about entire c
 ## Proposed Features
 
 <br>
-1. A student friendly website can be created.
-2. Students can directly get their info from the website through different sections.
-3. An AI based system can be introduced to provide info easily.
-4. The website can have different sections for each department, faculty etc.
-5. Hall, bank, library related info can be provided for individual cases separately.
+1. A student friendly website can be created.<br>
+2. Students can directly get their info from the website through different sections.<br>
+3. An AI based system can be introduced to provide info easily.<br>
+4. The website can have different sections for each department, faculty etc.<br>
+5. Hall, bank, library related info can be provided for individual cases separately.<br>
